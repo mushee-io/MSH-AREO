@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mushee Public Goods Hub — Funding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">◔</div>
+      <div>
+        <div class="brand-title">Mushee <span class="pill">Funding</span></div>
+        <div class="brand-sub">UK-incorporated · global reach</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Overview</a>
+      <a class="nav-link active" href="grants.html">Funding</a>
+      <a class="nav-link" href="index.html#commons">Commons</a>
+      <a class="nav-link" href="index.html#impact">Impact</a>
+    </nav>
+
+    <a class="btn btn-primary" href="grants.html">Explore funding ↗</a>
+  </header>
+
+  <main class="page">
+    <section class="panel">
+      <div class="page-head">
+        <div>
+          <div class="row-inline">
+            <h2>Funding</h2>
+            <span class="pill">Search & filter</span>
+          </div>
+          <p class="section-lead">A curated funding layer for Base-native public goods, ecosystem tooling, and aligned founders.</p>
+        </div>
+        <div class="page-actions">
+          <button class="btn btn-ghost" id="resetFilters">Reset</button>
+          <a class="btn btn-primary" href="#results">Jump to results</a>
+        </div>
+      </div>
+
+      <section class="filters">
+        <div class="chip-row">
+          <button class="chip active" data-chip="all">All</button>
+          <button class="chip" data-chip="web3">Web3</button>
+          <button class="chip" data-chip="ai">AI</button>
+          <button class="chip" data-chip="public goods">Public Goods</button>
+          <button class="chip" data-chip="accelerators">Accelerators</button>
+        </div>
+
+        <div class="filter-grid">
+          <input id="searchInput" class="input" placeholder="Search by name, provider, tags..." />
+          <select id="categoryFilter" class="input">
+            <option value="">All categories</option>
+            <option>Public Goods</option>
+            <option>Web3</option>
+            <option>AI</option>
+            <option>Accelerators</option>
+          </select>
+          <select id="regionFilter" class="input">
+            <option value="">All regions</option>
+            <option>Base</option>
+            <option>Global</option>
+            <option>UK</option>
+            <option>US</option>
+          </select>
+          <select id="sortFilter" class="input">
+            <option value="relevance">Sort: relevance</option>
+            <option value="amount">Sort: amount</option>
+            <option value="stage">Sort: stage</option>
+          </select>
+          <select id="stageFilter" class="input">
+            <option value="">All stages</option>
+            <option>Idea</option>
+            <option>MVP</option>
+            <option>Pilot-ready</option>
+            <option>Growth</option>
+          </select>
+          <select id="typeFilter" class="input">
+            <option value="">All funding types</option>
+            <option>Grant</option>
+            <option>Accelerator</option>
+            <option>Retroactive</option>
+            <option>Hybrid</option>
+          </select>
+          <div class="results-box">Showing <strong id="resultsCount">0</strong> results</div>
+        </div>
+      </section>
+
+      <section id="results" class="cards-grid"></section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
